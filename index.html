@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Skaner win</title>
+
+    <!-- QuaggaJS – biblioteka do odczytu kodów kreskowych -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/quagga/0.12.1/quagga.min.js"></script>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 0; padding: 0;}
+        #scanner-container {position: relative; width: 100%; max-width: 480px; margin: auto;}
+        #video {width: 100%; height: auto; border: 2px solid #333;}
+        #result {margin-top: 1em; font-size: 1.2rem; text-align: center;}
+    </style>
+</head>
+<body>
+
+<h1 style="text-align:center;">Skaner kodów kreskowych wina</h1>
+
+<div id="scanner-container">
+    <video id="video" autoplay muted playsinline></video>
+</div>
+
+<div id="result"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
